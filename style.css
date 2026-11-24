@@ -236,7 +236,7 @@ nav .login-button a {
 }
 
 footer {
-  background-color: #222;
+  background-color: #000000;
   color: white;
   text-align: center;
   padding: 30px 10px;
@@ -247,7 +247,7 @@ footer {
 }
 
 .footer p {
-  color: #ccc;
+  color: #f76bbf;
   margin-bottom: 20px;
 }
 
@@ -258,7 +258,7 @@ footer {
 }
 
 .footer-links a:hover {
-  color: orange;
+  color: #f76bbf;
 }
 
 .copyright {
