@@ -18,6 +18,12 @@ header p {
   color: #f76bbf;
   font-weight: bold;
 }
+header .p1 {
+  font-size: 15px;
+  color: #777;
+  text-align: left;
+}
+
 nav {
   display: flex;
   justify-content: space-between;
